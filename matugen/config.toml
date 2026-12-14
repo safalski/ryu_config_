@@ -29,3 +29,7 @@ post_hook   = 'sh ~/.config/matugen/sway-live.sh'
 # [templates.typeshi-flatpak]
 # input_path = "~/.config/matugen/templates/typeshi.ini"
 # output_path = "~/.var/app/np.com.safallama.typeshi/config/typeShi/config.ini"
+
+[templates.rawdogg]
+input_path = "~/.config/matugen/templates/rawdogg.conf"
+output_path = "~/.config/rawdogg/theme.conf"
